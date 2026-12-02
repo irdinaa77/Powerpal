@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About The Electricity Bill Estimator"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#1976D2"
+            android:padding="18dp"/>
+
+        <!-- About Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ℹ️ About This App"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1769AA"
+            android:gravity="center"
+            android:padding="20dp"/>
+
+        <!-- Student Photo -->
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_gravity="center"
+            android:src="@drawable/student_photo"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student photo"/>
+
+        <!-- Student Information -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:layout_margin="16dp"
+            android:padding="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:id="@+id/txtStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="IRDINA SOFIYAH BINTI JAILANI"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:textSize="16sp"/>
+
+            <TextView
+                android:id="@+id/txtStudentID"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student ID: 2024238746"
+                android:textColor="#777777"
+                android:paddingTop="6dp"/>
+
+            <TextView
+                android:id="@+id/txtGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Group: CDCS2405C"
+                android:textColor="#777777"
+                android:paddingTop="4dp"/>
+
+            <TextView
+                android:id="@+id/txtCourse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Course: ICT602 - Mobile Tech and Development"
+                android:textColor="#777777"
+                android:paddingTop="4dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="© 2026 All Rights Reserved."
+                android:textColor="#777777"
+                android:textSize="12sp"
+                android:paddingTop="8dp"/>
+        </LinearLayout>
+
+        <!-- GitHub Button -->
+        <Button
+            android:id="@+id/btnGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:text="🌐 OPEN GITHUB REPOSITORY"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#333333"/>
+
+        <!-- Instructions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:layout_margin="16dp"
+            android:padding="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📖 How to Use the App"
+                android:textColor="#1769AA"
+                android:textStyle="bold"
+                android:textSize="17sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select the billing month from the dropdown menu.\n\n2. Enter electricity consumption (1 to 1000 kWh).\n\n3. Choose your rebate percentage (0% to 5%).\n\n4. Tap CALCULATE &amp; SAVE BILL to view breakdown and store data.\n\n5. Tap VIEW BILL HISTORY to view, edit or delete records."
+                android:textColor="#444444"
+                android:textSize="14sp"
+                android:paddingTop="12dp"
+                android:lineSpacingExtra="3dp"/>
+        </LinearLayout>
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="20dp"
+            android:text="BACK TO MAIN SCREEN"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1976D2"/>
+
+    </LinearLayout>
+</ScrollView>

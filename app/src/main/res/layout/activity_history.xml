@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F7FC"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚡ PowerPal"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#1769AA"
+        android:paddingBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bill History"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#173D5E"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"/>
+
+    <ListView
+        android:id="@+id/listViewHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#D9E4EF"
+        android:dividerHeight="1dp"/>
+
+    <TextView
+        android:id="@+id/txtEmptyHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="🧾\n\nNo Bill Records Yet\n\nYour saved electricity bills will appear here."
+        android:textSize="16sp"
+        android:textColor="#777777"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        android:padding="24dp"
+        android:visibility="gone"/>
+
+    <!-- Back to Main Screen Button -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="BACK TO MAIN SCREEN"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#1976D2"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="10dp"/>
+
+</LinearLayout>
